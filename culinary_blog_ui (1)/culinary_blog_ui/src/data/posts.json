@@ -1,0 +1,152 @@
+[
+  {
+    "id": 1,
+    "title": "Artisanal Sourdough Focaccia with Roasted Garlic & Rosemary",
+    "category": "Bakes & Breads",
+    "dietTag": "Vegetarian",
+    "author": "Chef Kavya Sundaram",
+    "date": "2026-12-14",
+    "readTime": "6 min read",
+    "prepTime": "45 min + ferment",
+    "likes": 84,
+    "featured": true,
+    "excerpt": "Crisp golden olive-oil crust, airy open crumb, and sweet caramelized garlic cloves in every dimple.",
+    "content": "Great focaccia starts with patience and generous cold-pressed olive oil. Allowing the dough to cold-ferment slowly builds complex flavor and a blistered, golden crust when baked at high heat. Press deep dimples across the surface with oiled fingertips, scatter fresh rosemary needles and flaky sea salt, and drizzle extra olive oil right as it leaves the oven.",
+    "highlights": [
+      "High-hydration dough",
+      "Cold-fermented 18 hrs",
+      "Extra-virgin olive oil finish"
+    ],
+    "tags": [
+      "Sourdough",
+      "Focaccia",
+      "Baking"
+    ],
+    "accent": "#c25934"
+  },
+  {
+    "id": 2,
+    "title": "Smoky Malabar Pepper Chicken & Curry Leaf Roast",
+    "category": "Regional Mains",
+    "dietTag": "Non-Veg",
+    "author": "Rohan Menon",
+    "date": "2026-12-11",
+    "readTime": "7 min read",
+    "prepTime": "35 mins",
+    "likes": 112,
+    "featured": true,
+    "excerpt": "Coarsely crushed black peppercorns, shallots, and crisp curry leaves slow-roasted to a rich, aromatic glaze.",
+    "content": "Instead of pre-ground spice powders, freshly cracking whole black peppercorns and fennel seeds unlocks a vibrant, citrusy warmth. Slow-cooking sliced pearl onions and ginger-garlic paste until deep amber creates a naturally thick coating without heavy cream. Finish with a final toss of fresh curry leaves fried in coconut oil for unmistakable aroma.",
+    "highlights": [
+      "Freshly cracked pepper",
+      "Pearl onion reduction",
+      "Coconut oil tempering"
+    ],
+    "tags": [
+      "Malabar",
+      "Spices",
+      "Dinner"
+    ],
+    "accent": "#9a3412"
+  },
+  {
+    "id": 3,
+    "title": "Charred Citrus & Avocado Salad with Toasted Pistachios",
+    "category": "Fresh & Bowls",
+    "dietTag": "Vegan",
+    "author": "Nandini Rao",
+    "date": "2026-12-08",
+    "readTime": "4 min read",
+    "prepTime": "15 mins",
+    "likes": 63,
+    "featured": false,
+    "excerpt": "Bright blood orange segments, creamy avocado slices, and crunchy roasted pistachios over tender greens.",
+    "content": "Bitter greens and rich avocados come alive when paired with bright citrus acidity and toasted nuts. Lightly charring orange halves on a hot skillet deepens their sweetness while keeping a refreshing juice factor. Whisking olive oil with a touch of Dijon mustard, lemon zest, and flaky salt ties every bite together effortlessly.",
+    "highlights": [
+      "15-minute prep",
+      "Roasted nut crunch",
+      "Bright citrus vinaigrette"
+    ],
+    "tags": [
+      "Salad",
+      "Vegan",
+      "Fresh"
+    ],
+    "accent": "#3f6212"
+  },
+  {
+    "id": 4,
+    "title": "Cardamom & Burnt Honey Flan with Pistachio Crumb",
+    "category": "Desserts",
+    "dietTag": "Vegetarian",
+    "author": "Meera Krishnan",
+    "date": "2026-12-04",
+    "readTime": "5 min read",
+    "prepTime": "50 mins",
+    "likes": 91,
+    "featured": false,
+    "excerpt": "Silky baked custard infused with freshly ground green cardamom over a deep amber caramel-honey base.",
+    "content": "Steeping whole or freshly crushed green cardamom pods in warm milk and cream gives classic custard a fragrant, floral lift. Caramelizing sugar slowly until rich amber\u2014without burning\u2014creates a bittersweet sauce that balances the creamy pudding. Chill thoroughly before inverting so the caramel ribbons cleanly around the plate.",
+    "highlights": [
+      "Silky water-bath bake",
+      "Green cardamom aroma",
+      "Amber caramel glaze"
+    ],
+    "tags": [
+      "Dessert",
+      "Cardamom",
+      "Sweet"
+    ],
+    "accent": "#b45309"
+  },
+  {
+    "id": 5,
+    "title": "Spiced Ginger & Lemongrass Citrus Cooler",
+    "category": "Drinks & Sippers",
+    "dietTag": "Vegan",
+    "author": "Vikram Dev",
+    "date": "2026-11-30",
+    "readTime": "3 min read",
+    "prepTime": "10 mins",
+    "likes": 49,
+    "featured": false,
+    "excerpt": "A crisp, refreshing non-alcoholic sipper balancing zesty ginger infusion, bruised lemongrass, and lime.",
+    "content": "Simmering thinly sliced fresh ginger and bruised lemongrass stalks with a touch of jaggery or raw cane sugar creates a bright botanical syrup in minutes. Cool completely, strain, and pour over tall glasses packed with ice, fresh lime juice, and sparkling water. Garnish with a mint sprig and a twist of lime peel.",
+    "highlights": [
+      "Botanical syrup",
+      "Sparkling finish",
+      "Ready in 10 mins"
+    ],
+    "tags": [
+      "Beverage",
+      "Ginger",
+      "Refreshing"
+    ],
+    "accent": "#0f766e"
+  },
+  {
+    "id": 6,
+    "title": "Crispy Herb & Chickpea Pan-Seared Fritters",
+    "category": "Small Plates",
+    "dietTag": "Vegan",
+    "author": "Ananya Sharma",
+    "date": "2026-11-26",
+    "readTime": "5 min read",
+    "prepTime": "25 mins",
+    "likes": 77,
+    "featured": false,
+    "excerpt": "Golden shallow-fried patties packed with tender chickpeas, dill, parsley, and lemony tahini dip.",
+    "content": "Coarsely mashing cooked chickpeas rather than blending them into a smooth paste keeps the texture light and crisp on the outside while tender inside. Folding in finely chopped herbs, cumin, and a spoonful of chickpea flour binds the patties cleanly without heavy oil. Serve warm with a tangy lemon-garlic dip.",
+    "highlights": [
+      "Crisp shallow pan-sear",
+      "Herb-forward flavor",
+      "Great party starter"
+    ],
+    "tags": [
+      "Starters",
+      "Chickpeas",
+      "Savory"
+    ],
+    "accent": "#a16207"
+  }
+]
