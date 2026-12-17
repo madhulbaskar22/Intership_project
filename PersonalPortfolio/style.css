@@ -1,0 +1,160 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #eef2f7;
+    color: #263449;
+    line-height: 1.8;
+    padding: 35px 15px;
+}
+
+/* Main Container */
+.resume {
+    max-width: 950px;
+    margin: auto;
+    background: #ffffff;
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 10px 35px rgba(0,0,0,0.10);
+}
+
+/* Header */
+header {
+    background: linear-gradient(135deg, #172554, #334e8c);
+    color: white;
+    text-align: center;
+    padding: 65px 20px;
+}
+
+header h1 {
+    font-size: 38px;
+    letter-spacing: 3px;
+    margin-bottom: 10px;
+}
+
+header h3 {
+    font-size: 19px;
+    font-weight: normal;
+    color: #dbeafe;
+}
+
+header p {
+    margin-top: 15px;
+    color: #bfdbfe;
+    font-size: 14px;
+    letter-spacing: 1px;
+}
+
+/* Main Content */
+main {
+    padding: 40px 55px;
+}
+
+/* Sections */
+section {
+    margin-bottom: 32px;
+    padding: 22px;
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+section:hover {
+    border-color: #647fbd;
+    box-shadow: 0 5px 15px rgba(23,37,84,0.08);
+}
+
+section h2 {
+    color: #172554;
+    font-size: 20px;
+    margin-bottom: 16px;
+    border-left: 5px solid #526fba;
+    padding-left: 14px;
+}
+
+section p {
+    font-size: 15px;
+    margin-bottom: 7px;
+}
+
+section h3 {
+    color: #334e8c;
+    margin-bottom: 8px;
+}
+
+/* Skills */
+.skills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.skills span {
+    background: #e8edff;
+    color: #172554;
+    padding: 8px 18px;
+    border-radius: 25px;
+    font-size: 14px;
+    font-weight: 600;
+    border: 1px solid #d1dcff;
+}
+
+/* Internship List */
+ul {
+    padding-left: 25px;
+    margin-top: 10px;
+}
+
+li {
+    margin-bottom: 7px;
+}
+
+/* Footer */
+footer {
+    background: #172554;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    font-size: 14px;
+}
+
+footer p {
+    margin: 5px;
+}
+
+/* Mobile Responsive */
+@media (max-width: 600px) {
+
+    body {
+        padding: 10px;
+    }
+
+    header {
+        padding: 40px 15px;
+    }
+
+    header h1 {
+        font-size: 27px;
+    }
+
+    header h3 {
+        font-size: 15px;
+    }
+
+    main {
+        padding: 20px 15px;
+    }
+
+    section {
+        padding: 17px;
+    }
+
+    section h2 {
+        font-size: 18px;
+    }
+}
